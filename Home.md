@@ -1,6 +1,6 @@
 O_Csysex is modified firmware for mxmxmx's Ornament and Crime synthesizer module.
 
-It's identical to Ornament and Crime 1.3.4, but it includes an app ("MIDI Transfer") that enables transfer of module settings to and from a computer via MIDI system exclusive over USB.
+It's identical to Ornament and Crime 1.3.4, but it includes an app ([MIDI Transfer](https://github.com/Chysn/O_Csysex/wiki/MIDI-Transfer)) that enables transfer of module settings to and from a computer via MIDI system exclusive over USB.
 
 ## Compilation Note
 
