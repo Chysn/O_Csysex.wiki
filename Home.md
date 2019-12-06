@@ -4,7 +4,7 @@ It's identical to Ornament and Crime 1.3.4, but it includes an app ([MIDI Transf
 
 ## Compilation Note
 
-If you compile Hemisphere Suite with the Arduino IDE, follow the instructions on the Ornament and Crime website _except for the following_:
+If you compile O_Csysex with the Arduino IDE, follow the instructions on the Ornament and Crime website _except for the following_:
 
 * _USB Type_ should be set to "MIDI" instead of "No USB"
 * To make room for MIDI Transfer, one of the apps should be removed from the software/o_c_REV/OC_apps.ino file by commenting out the two DECLARE_APP() lines corresponding to that app
